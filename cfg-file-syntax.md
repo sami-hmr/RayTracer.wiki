@@ -39,3 +39,4 @@ create a list variable:
 list = (1, 1, 1);
 ```
 a list is a suite of values placed between parentheses '()' and separated with commas ','
+***note: a list can also contain objects***: ```objects = ({ name = "name" }, { value = "hey" });```
