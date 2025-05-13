@@ -7,4 +7,4 @@
 
 ### Plugins configuration
 
-[how to write your how plugin](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/write-your-own-plugin)
+- [how to write your how plugin](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/write-your-own-plugin)
