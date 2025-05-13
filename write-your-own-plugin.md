@@ -1,3 +1,27 @@
 ## How to write your own shape
 
 to create your how shape, you need to create a class that inherit from [AShape](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/ashape)
+
+you need to overwrite all the following methods:
+
+```cpp
+void move(const Math::Vector3D &offset);
+void rotate(const Math::Vector3D &angles);
+void scale(size_t scale);
+void setPosition(const Math::Vector3D &newPos);
+```
+
+you also need to have a constructor with the following syntax:
+```cpp
+YourCustomShape(const libconfig::Setting &);
+```
+it means that it is your job to parse the elements inside the 'data' object
+
+finally, you need a function in c called "entry_point" like this:
+```cpp
+extern "C" {
+void *entry_point(const libconfig::Setting &config) {
+  return new YourCustomShape(config);
+}
+}
+```
