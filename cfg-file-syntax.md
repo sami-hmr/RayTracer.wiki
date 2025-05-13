@@ -38,5 +38,8 @@ create a list variable:
 ```
 list = (1, 1, 1);
 ```
-a list is a suite of values placed between parentheses '()' and separated with commas ','
+a list is a suite of values placed between parentheses '()' and separated with commas ','.
+
 ***note: a list can also contain objects***: ```objects = ({ name = "name" }, { value = "hey" });```
+
+for a more complete documentation with developer side, go check the [the real doc](https://hyperrealm.github.io/libconfig/libconfig_manual.html)
