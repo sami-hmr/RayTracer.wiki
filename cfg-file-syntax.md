@@ -31,3 +31,11 @@ obj = {
 an object is a value that contains variables.
 
 ***note: ';' is optional***
+
+### lists
+
+create a list variable:
+```
+list = (1, 1, 1);
+```
+a list is a suite of values placed between parentheses '()' and separated with commas ','
