@@ -3,6 +3,6 @@
 ### Config file documentation
 
 - [cfg file syntax](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/cfg-file-syntax)
-- [how to write RayTracer](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/ray-tracer-config)
+- [how to write RayTracer config files](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/ray-tracer-config)
 
 ### Plugins configuration
