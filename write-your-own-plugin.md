@@ -38,7 +38,7 @@ void *entry_point(const libconfig::Setting &config) {
 to create your how shape, you need to create a class that inherit from [Materials](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/materials)
 
 you need to overwrite all the following methods:
-```
+```cpp
 bool scatter(const Ray &r_in, const HitRecord &rec, Math::Vector3D &attenuation, Ray &scattered) const;
 std::unique_ptr<Material> duplicate(void);
 void setColor(const Math::Vector3D &newColor);
