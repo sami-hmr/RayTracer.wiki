@@ -55,4 +55,4 @@ get the material of the shape, just as the method above, you dont have to overri
 ```cpp
 void save(libconfig::Setting &parent) const;
 ```
-write the data of the shape inside a parent libconfig node. [for more infos about libconfig]()
+write the data of the shape inside a parent libconfig node. [for more infos about libconfig](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/cfg-file-syntax)
