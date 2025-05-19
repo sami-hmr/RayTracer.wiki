@@ -32,3 +32,5 @@ void *entry_point(const libconfig::Setting &config) {
 }
 }
 ```
+
+## How to write your own material
