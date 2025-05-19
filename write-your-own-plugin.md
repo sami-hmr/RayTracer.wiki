@@ -9,7 +9,14 @@ void move(const Math::Vector3D &offset);
 void rotate(const Math::Vector3D &angles);
 void scale(size_t scale);
 void setPosition(const Math::Vector3D &newPos);
+HitRecord hits(const Ray &ray, Interval ray_t) const;
+Math::Vector3D getPointColor(const Math::Vector3D &point) const;
+void setMaterial(std::unique_ptr<Material> &);
+std::unique_ptr<Material> &getMaterial();
+void save(libconfig::Setting &parent) const;
 ```
+
+[here]() is the specifications of all the methods
 
 you also need to have a constructor with the following syntax:
 ```cpp
