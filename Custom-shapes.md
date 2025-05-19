@@ -3,7 +3,7 @@
     type = "shape"
     name = "customShape"
     data = {
-    file = "3dmodels/Shelby.obj"
+    file = "3dmodels/yourFile.obj"
         scale = 0.5
         pos = {
             x = -2
