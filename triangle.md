@@ -2,30 +2,31 @@
 {
     type = "shape"
     name = "triangle"
-    material = {
-            type = "lambertian"
-            data = {
-                red = 255
-                green = 255
-                blue = 255
-            };
-        };
     data = {
-            a = {
-                x = 1
-                y = 1
-                z = -1
-            };
-            b = {
-                x = 0
-                y = 0
-                z = 0
-            };
-            c = {
-                x = 0
-                y = 0
-                z = 0
-            };
+        a = {
+            x = -100
+            y = -100
+            z = -3
         }
-    },
+        b = {
+            x = 100
+            y = -100
+            z = -3
+        }
+        c = {
+            x = 0
+            y = 100
+            z = -3
+        }
+    }
+    material = {
+        type = "metal"
+        data = {
+            fuzz = 0
+            red = 224
+            green = 224
+            blue = 224
+        }
+    }
+}
 ```
