@@ -5,8 +5,6 @@
     material = {
         type = "diffuseLight";
         data = {
-            refraction_index = 1.3
-            fuzz = 0.1
             red = 255;
             green = 0;
             blue = 0;
