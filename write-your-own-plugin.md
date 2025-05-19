@@ -16,7 +16,7 @@ std::unique_ptr<Material> &getMaterial();
 void save(libconfig::Setting &parent) const;
 ```
 
-[here]() is the specifications of all the methods
+[here](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/methods_details) is the specifications of all the methods
 
 you also need to have a constructor with the following syntax:
 ```cpp
