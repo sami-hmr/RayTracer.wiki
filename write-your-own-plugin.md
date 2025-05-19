@@ -34,3 +34,6 @@ void *entry_point(const libconfig::Setting &config) {
 ```
 
 ## How to write your own material
+
+to create your how shape, you need to create a class that inherit from [Materials](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/materials)
+
