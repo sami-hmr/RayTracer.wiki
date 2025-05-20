@@ -46,3 +46,18 @@ void save(libconfig::Setting &parent) const;
 Math::Vector3D emitted(const Ray &, const HitRecord &);
 ```
 [here](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/material-methods) is the specifications of all the methods
+
+you also need to have a constructor with the following syntax:
+```cpp
+YourCustomMaterial(const libconfig::Setting &);
+```
+it means that it is your job to parse the elements inside the 'data' object
+
+finally, you need a function in c called "entry_point" like this:
+```cpp
+extern "C" {
+void *entry_point(const libconfig::Setting &config) {
+  return new YourCustomMaterial(config);
+}
+}
+```
