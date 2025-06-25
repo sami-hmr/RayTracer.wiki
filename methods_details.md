@@ -29,7 +29,7 @@ this method, unlike the move method, set the position of your shape
 HitRecord hits(const Ray &ray, Interval ray_t) const;
 ```
 this method, return a hit record instance with the information of the possible hit of the ray on your shape
-for more information about hitRecord: [click here](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/hit-record)
+for more information about hitRecord: [click here](https://github.com/PouletHalal/RayTracer//wiki/hit-record)
 
 ### get point color
 ```cpp
@@ -55,4 +55,4 @@ get the material of the shape, just as the method above, you dont have to overri
 ```cpp
 void save(libconfig::Setting &parent) const;
 ```
-write the data of the shape inside a parent libconfig node. [for more infos about libconfig](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/cfg-file-syntax)
+write the data of the shape inside a parent libconfig node. [for more infos about libconfig](https://github.com/PouletHalal/RayTracer//wiki/cfg-file-syntax)

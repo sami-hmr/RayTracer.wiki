@@ -1,7 +1,7 @@
 ## RayTracer config file
 
 for this page, we will assume you are aware of the libconfig format, if not
-I invite you to read the page dedicated to [libconfig syntax](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/cfg-file-syntax)
+I invite you to read the page dedicated to [libconfig syntax](https://github.com/PouletHalal/RayTracer//wiki/cfg-file-syntax)
 
 ### Camera
 
@@ -60,8 +60,8 @@ an object can be a shape
 
 ### here a list of all the available shapes
 
-- [Sphere](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/sphere)
-- [Triangle](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/triangle)
-- [Plane](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/plane)
-- [Cylinder](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/cylinder)
-- [Custom shapes](https://github.com/EpitechPromo2028/B-OOP-400-PAR-4-1-raytracer-boris.cheng/wiki/custom-shapes)
+- [Sphere](https://github.com/PouletHalal/RayTracer//wiki/sphere)
+- [Triangle](https://github.com/PouletHalal/RayTracer//wiki/triangle)
+- [Plane](https://github.com/PouletHalal/RayTracer//wiki/plane)
+- [Cylinder](https://github.com/PouletHalal/RayTracer//wiki/cylinder)
+- [Custom shapes](https://github.com/PouletHalal/RayTracer//wiki/custom-shapes)
